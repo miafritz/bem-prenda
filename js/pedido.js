@@ -1,5 +1,5 @@
 /* =====================================================
-   BEM PRENDA — PÁGINA DE PEDIDO
+   BEM PRENDADA — PÁGINA DE PEDIDO
 
    Sabores, tamanhos e preços: data/produtos.json
    WhatsApp e prazo mínimo:    data/configuracoes.json
