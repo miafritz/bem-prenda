@@ -1,0 +1,10 @@
+{
+  "categorias": [
+    { "id": "bolos", "nome": "Bolos" },
+    { "id": "bolos-caseiros", "nome": "Bolos caseiros" },
+    { "id": "doces-tradicionais", "nome": "Doces tradicionais" },
+    { "id": "doces-gourmet", "nome": "Doces gourmet" },
+    { "id": "kits", "nome": "Kits de aniversário" },
+    { "id": "ovos", "nome": "Ovos de Páscoa" }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "_comoEditar": [
+    "SABOR NOVO: copie uma linha da lista, cole embaixo e troque o nome.",
+    "VÍRGULA: toda linha da lista termina com vírgula, menos a última.",
+    "PREÇO: número = soma no total | 0 = já incluso | null = valor sob consulta."
+  ],
+
+  "bolo": {
+    "recheios": [
+      "Brigadeiro",
+      "Torta de bolacha",
+      "Cappuccino",
+      "Prestígio",
+      "Branquinho",
+      "Dois amores",
+      "Creme de Ninho",
+      "Creme de chocolate",
+      "Ninho com goiaba",
+      "Geleia de morango",
+      "Caramelo salgado",
+      "Charge",
+      "Sensação",
+      "Doce de leite",
+      "Rapadura"
+    ],
+
+    "massas": [
+      "Baunilha",
+      "Chocolate",
+      "Red Velvet"
+    ],
+
+    "tamanhos": [
+      { "nome": "Pequeno", "serve": 15, "preco": 95 },
+      { "nome": "Médio", "serve": 25, "preco": 135 },
+      { "nome": "Grande", "serve": 35, "preco": 210 },
+      { "nome": "Extra grande", "serve": 50, "preco": 270 }
+    ],
+
+    "decoracoes": [
+      { "nome": "Decoração simples", "tipoDeBolo": "Bolo simples", "preco": 0, "pedirDescricao": false },
+      { "nome": "Decoração de festa", "tipoDeBolo": "Bolo de festa", "preco": null, "pedirDescricao": true }
+    ],
+
+    "coberturas": [
+      { "nome": "A combinar (sem ganache)", "preco": 0 },
+      { "nome": "Ganache", "preco": 35 },
+      { "nome": "Outra cobertura", "preco": null }
+    ],
+
+    "acompanhamentos": [
+      { "nome": "Bombons", "preco": null },
+      { "nome": "Nozes", "preco": null },
+      { "nome": "Frutas", "preco": null, "opcoes": ["Morango", "Abacaxi", "Pêssego", "Ameixa"] }
+    ],
+
+    "adicionais": [
+      { "nome": "Topo personalizado", "preco": null }
+    ],
+
+    "quantidadeDeRecheios": { "minimo": 2, "maximo": 3, "inclusosNoPreco": 2 }
+  },
+
+  "docinhos": [
+    {
+      "id": "doces-tradicionais",
+      "nome": "Doces tradicionais",
+      "precoDoCento": 120,
+      "sabores": [
+        "Brigadeiro",
+        "Branquinho",
+        "Beijinho",
+        "Casadinho"
+      ]
+    },
+    {
+      "id": "doces-gourmet",
+      "nome": "Doces gourmet",
+      "precoDoCento": 175,
+      "sabores": [
+        "Churros",
+        "Ferreirinho",
+        "Ninho com Nutella",
+        "Oreo",
+        "Brigadeiro de morango",
+        "Brigadeiro belga"
+      ]
+    }
+  ]
+}

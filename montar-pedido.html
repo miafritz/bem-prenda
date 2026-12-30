@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#38231f">
+
+  <meta name="description" content="Monte seu bolo ou cento de docinhos e envie o pedido pelo WhatsApp.">
+
+  <title>Monte sua encomenda | Bem Prenda</title>
+
+  <!-- Prévia do link no WhatsApp e nas redes. Troque SEU-SITE.com.br pelo endereço do site. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monte sua encomenda | Bem Prenda">
+  <meta property="og:description" content="Monte seu bolo ou cento de docinhos e envie o pedido pelo WhatsApp.">
+  <meta property="og:image" content="https://miafritz.github.io/bem-prenda/img/compartilhar.jpg">
+
+  <link rel="icon" href="./img/icone.png">
+  <link rel="apple-touch-icon" href="./img/icone.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos do site e da página de pedidos -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/pedido.css">
+
+  <!-- JavaScript da página de pedidos -->
+  <script src="./js/dados.js" defer></script>
+  <script src="./js/carrinho.js" defer></script>
+  <script src="./js/pedido.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="pedido-header">
+    <a class="pedido-logo" href="./index.html">
+      Bem Prenda
+    </a>
+
+    <a class="voltar-site" href="./index.html">
+      Voltar ao site
+    </a>
+  </header>
+
+  <main class="pedido-container">
+
+    <!-- Introdução -->
+    <div class="pedido-intro">
+      <span class="sobretitulo">ENCOMENDAS</span>
+
+      <h1>Monte sua encomenda</h1>
+
+      <p>
+        Escolha seus produtos, personalize cada detalhe
+        e envie seu pedido pelo WhatsApp.
+      </p>
+    </div>
+
+    <div id="aviso-carregamento" class="aviso" role="status">
+      Carregando opções da confeitaria...
+    </div>
+
+    <!-- TELA INICIAL -->
+    <section id="tela-inicial" class="tela-pedido" hidden>
+
+      <div class="secao-titulo">
+        <div>
+          <span class="sobretitulo">1. ESCOLHA OS PRODUTOS</span>
+          <h2>O que você deseja encomendar?</h2>
+        </div>
+      </div>
+
+      <div class="opcoes-produtos">
+
+        <!-- BOLOS -->
+        <article class="produto-escolha">
+
+          <div class="produto-icone" aria-hidden="true">
+            🎂
+          </div>
+
+          <div class="produto-escolha-conteudo">
+            <h3>Bolo simples ou de festa</h3>
+
+            <p>
+              Escolha o tamanho, a massa, os recheios,
+              os acompanhamentos e a decoração.
+            </p>
+
+            <span id="preco-inicial-bolo" class="preco-inicial"></span>
+          </div>
+
+          <button
+            id="botao-adicionar-bolo"
+            class="botao botao-principal"
+            type="button"
+          >
+            Personalizar bolo
+          </button>
+
+        </article>
+
+        <!-- DOCINHOS -->
+        <article class="produto-escolha">
+
+          <div class="produto-icone" aria-hidden="true">
+            🍬
+          </div>
+
+          <div class="produto-escolha-conteudo">
+            <h3>Cento de docinhos</h3>
+
+            <p>
+              Monte seu cento com até quatro sabores,
+              distribuindo as 100 unidades.
+            </p>
+
+            <span id="preco-inicial-doces" class="preco-inicial"></span>
+          </div>
+
+          <button
+            id="botao-adicionar-doces"
+            class="botao botao-secundario"
+            type="button"
+          >
+            Personalizar docinhos
+          </button>
+
+        </article>
+
+      </div>
+
+      <!-- RESUMO DO PEDIDO -->
+      <section class="resumo-pedido">
+
+        <div class="resumo-cabecalho">
+          <div>
+            <span class="sobretitulo">2. SEU PEDIDO</span>
+            <h2>Minha encomenda</h2>
+          </div>
+
+          <span id="contador-itens" class="contador-itens" role="status">
+            0 itens
+          </span>
+        </div>
+
+        <div id="lista-carrinho" class="lista-carrinho">
+          <p class="carrinho-vazio">
+            Você ainda não adicionou nenhum produto.
+          </p>
+        </div>
+
+        <div class="resumo-total">
+          <span>Subtotal dos valores definidos</span>
+          <strong id="subtotal-pedido">R$ 0,00</strong>
+        </div>
+
+        <p id="aviso-orcamento" class="texto-orcamento" hidden>
+          Seu pedido tem opções que precisam de confirmação
+          de preço. O valor final será combinado pelo WhatsApp.
+        </p>
+
+        <!-- DADOS DO CLIENTE -->
+        <div class="dados-cliente">
+
+          <h3>Seus dados</h3>
+
+          <label for="nome-cliente">Nome</label>
+          <input
+            id="nome-cliente"
+            type="text"
+            autocomplete="name"
+            placeholder="Como podemos chamar você?"
+          >
+
+          <label for="data-evento">
+            Data desejada para retirada/entrega
+          </label>
+
+          <input
+            id="data-evento"
+            type="date"
+            aria-describedby="ajuda-data"
+          >
+
+          <small id="ajuda-data"></small>
+
+          <label for="observacoes-pedido">
+            Observações gerais (opcional)
+          </label>
+
+          <textarea
+            id="observacoes-pedido"
+            rows="3"
+            placeholder="Conte algo importante sobre sua encomenda..."
+          ></textarea>
+
+        </div>
+
+        <button
+          id="botao-finalizar"
+          class="botao botao-principal botao-finalizar"
+          type="button"
+          disabled
+        >
+          Enviar pedido pelo WhatsApp
+        </button>
+
+        <p class="nota-finalizacao">
+          O pedido será enviado para confirmação.
+          A encomenda só será confirmada após o atendimento
+          e o pagamento do sinal.
+        </p>
+
+      </section>
+
+    </section>
+
+    <!-- TELA DE PERSONALIZAÇÃO DO BOLO -->
+    <section id="tela-bolo" class="tela-pedido" hidden>
+
+      <button
+        class="link-voltar"
+        type="button"
+        data-voltar-inicio
+      >
+        ← Voltar aos produtos
+      </button>
+
+      <div class="secao-titulo">
+        <span class="sobretitulo">PERSONALIZAÇÃO</span>
+
+        <h2>Monte seu bolo</h2>
+
+        <p>
+          Preencha as opções abaixo. Os valores que dependem
+          da escolha serão confirmados pela confeitaria.
+        </p>
+      </div>
+
+      <form id="form-bolo" class="form-personalizacao">
+
+        <div class="campo-grupo">
+          <label for="bolo-tamanho">
+            1. Tamanho do bolo
+          </label>
+
+          <select id="bolo-tamanho" required></select>
+
+          <small>
+            O rendimento é uma estimativa informada pela confeitaria.
+          </small>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="bolo-massa">
+            2. Massa
+          </label>
+
+          <select id="bolo-massa" required></select>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="bolo-quantidade-recheios">
+            3. Quantos recheios?
+          </label>
+
+          <select id="bolo-quantidade-recheios" required></select>
+
+          <small>
+            O preço de um terceiro recheio pode variar
+            e será confirmado pela confeitaria.
+          </small>
+        </div>
+
+        <div id="campos-recheios" class="campos-recheios"></div>
+
+        <div class="campo-grupo">
+          <label for="bolo-cobertura">
+            4. Cobertura
+          </label>
+
+          <select id="bolo-cobertura" required></select>
+
+          <small>
+            As opções sem preço definido serão confirmadas pelo WhatsApp.
+          </small>
+        </div>
+
+        <!-- DECORAÇÃO -->
+        <fieldset class="campo-grupo campo-opcoes">
+
+          <legend>5. Decoração</legend>
+
+          <small>
+            É a decoração que define se o bolo é simples ou de festa.
+          </small>
+
+          <div
+            id="lista-decoracoes"
+            class="lista-opcoes"
+          ></div>
+
+        </fieldset>
+
+        <div
+          id="campo-descricao-decoracao"
+          class="campo-grupo"
+          hidden
+        >
+          <label for="bolo-descricao-decoracao">
+            Descreva como deseja a decoração de festa
+          </label>
+
+          <textarea
+            id="bolo-descricao-decoracao"
+            rows="4"
+            placeholder="Descreva cores, tema, detalhes e referências. Você poderá enviar uma foto pelo WhatsApp depois."
+          ></textarea>
+        </div>
+
+        <!-- ADICIONAIS -->
+        <fieldset class="campo-grupo campo-opcoes">
+
+          <legend>6. Adicionais (opcionais)</legend>
+
+          <div
+            id="lista-adicionais"
+            class="lista-opcoes"
+          ></div>
+
+        </fieldset>
+
+        <div class="campo-grupo">
+          <label for="bolo-observacoes">
+            Observações sobre este bolo (opcional)
+          </label>
+
+          <textarea
+            id="bolo-observacoes"
+            rows="3"
+            placeholder="Alguma informação adicional?"
+          ></textarea>
+        </div>
+
+        <!-- PREÇO -->
+        <div class="preco-calculado">
+          <span id="titulo-preco-bolo">Valor conhecido deste bolo</span>
+
+          <strong id="preco-bolo">
+            R$ 0,00
+          </strong>
+
+          <small id="aviso-preco-bolo"></small>
+        </div>
+
+        <button
+          class="botao botao-principal botao-largo"
+          type="submit"
+        >
+          Adicionar bolo à encomenda
+        </button>
+
+      </form>
+
+    </section>
+
+    <!-- TELA DE PERSONALIZAÇÃO DOS DOCINHOS -->
+    <section id="tela-doces" class="tela-pedido" hidden>
+
+      <button
+        class="link-voltar"
+        type="button"
+        data-voltar-inicio
+      >
+        ← Voltar aos produtos
+      </button>
+
+      <div class="secao-titulo">
+        <span class="sobretitulo">PERSONALIZAÇÃO</span>
+
+        <h2>Monte seu cento de docinhos</h2>
+
+        <p>
+          Escolha até quatro sabores.
+          O cento precisa totalizar exatamente 100 unidades.
+        </p>
+      </div>
+
+      <form id="form-doces" class="form-personalizacao">
+
+        <div class="campo-grupo">
+          <label for="doces-tipo">
+            Tipo de docinho
+          </label>
+
+          <select id="doces-tipo" required></select>
+        </div>
+
+        <fieldset class="campo-grupo campo-opcoes">
+
+          <legend>Sabores e quantidades</legend>
+
+          <p class="instrucao-sabores">
+            Selecione até quatro sabores e distribua
+            as 100 unidades em grupos de 25.
+          </p>
+
+          <div
+            id="lista-sabores-doces"
+            class="lista-sabores-doces"
+          ></div>
+
+          <small id="estado-sabores" role="status"></small>
+
+        </fieldset>
+
+        <!-- PREÇO -->
+        <div class="preco-calculado">
+          <span>Valor do cento</span>
+
+          <strong id="preco-doces">
+            R$ 0,00
+          </strong>
+
+          <small>
+            O valor corresponde a um cento.
+            Quantidades maiores poderão ser combinadas com a confeitaria.
+          </small>
+        </div>
+
+        <button
+          class="botao botao-principal botao-largo"
+          type="submit"
+        >
+          Adicionar cento à encomenda
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="pedido-footer">
+    <p>Bem Prenda · Confeitaria artesanal</p>
+  </footer>
+
+</body>
+</html>

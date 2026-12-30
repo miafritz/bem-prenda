@@ -1,0 +1,636 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#38231f">
+  <meta name="description" content="Bolos e doces artesanais para deixar suas celebrações ainda mais especiais.">
+
+  <title>Bem Prenda | Doceria artesanal</title>
+
+  <!-- Prévia do link no WhatsApp e nas redes. Troque SEU-SITE.com.br pelo endereço do site. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bem Prenda | Doceria artesanal">
+  <meta property="og:description" content="Bolos e doces artesanais para deixar suas celebrações ainda mais especiais.">
+  <meta property="og:image" content="https://miafritz.github.io/bem-prenda/img/compartilhar.jpg">
+
+  <link rel="icon" href="img/icone.png">
+  <link rel="apple-touch-icon" href="img/icone.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/dados.js" defer></script>
+  <script src="js/carrinho.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    Encomendas com pelo menos <b data-prazo>3 dias</b> de antecedência
+    <span>·</span>
+    Porto Alegre e região
+  </div>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Bem Prenda - página inicial">
+      <span class="brand-mark">bp</span>
+
+      <span class="brand-copy">
+        <strong>Bem Prenda</strong>
+        <small>DOCERIA ARTESANAL</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#catalogo">Cardápio</a>
+      <a href="#sobre">Nossa história</a>
+      <a href="#encomendas">Como encomendar</a>
+    </nav>
+
+    <a class="cart-link" href="montar-pedido.html">
+      <span class="cart-icon">♡</span>
+      <span>Meu pedido</span>
+      <b class="cart-count">0</b>
+    </a>
+
+  </header>
+
+  <main>
+
+    <!-- APRESENTAÇÃO PRINCIPAL -->
+    <section class="hero" id="inicio">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow">
+          <i></i>
+          FEITO COM CARINHO, PENSADO PARA CELEBRAR
+        </span>
+
+        <h1>
+          Um doce motivo<br>
+          para <em>comemorar.</em>
+        </h1>
+
+        <p>
+          Bolos especiais e docinhos feitos artesanalmente para transformar
+          seus momentos em lembranças deliciosas.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-dark" href="#catalogo">
+            Conheça o cardápio
+            <span>↗</span>
+          </a>
+
+          <a class="text-link" href="#sobre">
+            Conheça nossa história
+            <span>→</span>
+          </a>
+
+        </div>
+
+        <div class="hero-note">
+          <span class="note-star">✳</span>
+
+          <span>
+            <strong>Seu momento, do seu jeito.</strong>
+            <small>Encomendas personalizadas para celebrar.</small>
+          </span>
+        </div>
+
+      </div>
+
+      <div class="hero-art" aria-label="Composição ilustrativa de confeitaria">
+
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+
+        <div class="cake-illustration">
+
+          <div class="cake-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="cake-side">
+            <i class="drip drip-a"></i>
+            <i class="drip drip-b"></i>
+            <i class="drip drip-c"></i>
+            <b>✦</b>
+          </div>
+
+          <div class="cake-plate"></div>
+
+        </div>
+
+        <div class="floating-tag tag-top">
+          feito à mão
+          <span>♡</span>
+        </div>
+
+        <div class="floating-tag tag-bottom">
+          <span class="tag-dot"></span>
+          carinho em cada detalhe
+        </div>
+
+        <div class="art-caption">
+          BOLOS & DOCES<br>
+          <strong>PARA CELEBRAR</strong>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- DIFERENCIAIS -->
+    <section class="trust-strip" aria-label="Informações da confeitaria">
+
+      <div>
+        <span>✳</span>
+        <p>
+          <strong>Produção artesanal</strong>
+          <small>Feito especialmente para você</small>
+        </p>
+      </div>
+
+      <div>
+        <span>♡</span>
+        <p>
+          <strong>Do seu jeito</strong>
+          <small>Personalize sua encomenda</small>
+        </p>
+      </div>
+
+      <div>
+        <span>⌂</span>
+        <p>
+          <strong>Feito em Porto Alegre</strong>
+          <small>Retirada e entrega a combinar</small>
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- CARDÁPIO -->
+    <section class="section catalog-section" id="catalogo">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="eyebrow">ESCOLHA SEU FAVORITO</span>
+          <h2>Nosso <em>cardápio</em></h2>
+        </div>
+
+        <p>
+          Uma seleção feita para adoçar festas, encontros e pequenos
+          momentos especiais.
+        </p>
+
+      </div>
+
+
+      <!-- CATEGORIAS: os botões vêm de data/categorias.json (só as que têm algum card) -->
+      <div class="category-pills" role="group" aria-label="Categorias do cardápio"></div>
+
+
+      <!-- PRODUTOS EM DESTAQUE: preços e sabores vêm de data/produtos.json -->
+
+      <div class="product-grid">
+
+
+        <!-- BOLO DE BRANQUINHO, DOCE DE LEITE E RAPADURA -->
+        <article class="product-card" data-categoria="bolos">
+
+          <div class="product-image product-image-cake">
+
+            <span class="product-label">
+              ESPECIALIDADE
+            </span>
+
+            <div class="mini-cake">
+              <i></i>
+              <b>✦</b>
+            </div>
+
+            <span class="image-caption">
+              imagem ilustrativa
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>BOLOS</span>
+              <span>♡</span>
+            </div>
+
+            <h3>
+              Branquinho com doce de leite e rapadura
+            </h3>
+
+            <p>
+              Uma combinação especial da casa, perfeita para comemorar.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="price">
+                A partir de <strong data-preco="bolo">R$ 95</strong>
+              </span>
+
+              <a
+                href="montar-pedido.html#bolo"
+                aria-label="Personalizar bolo de branquinho com doce de leite e rapadura"
+              >
+                ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- BOLO DE CHOCOLATE -->
+        <article class="product-card" data-categoria="bolos">
+
+          <div class="product-image product-image-choco">
+
+            <span class="product-label">
+              QUERIDINHO
+            </span>
+
+            <div class="choco-dessert">
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="image-caption">
+              imagem ilustrativa
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>BOLOS</span>
+              <span>♡</span>
+            </div>
+
+            <h3>
+              Chocolate bem chocolatudo
+            </h3>
+
+            <p>
+              Para quem acredita que chocolate nunca é demais.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="price">
+                A partir de <strong data-preco="bolo">R$ 95</strong>
+              </span>
+
+              <a
+                href="montar-pedido.html#bolo"
+                aria-label="Personalizar bolo de chocolate"
+              >
+                ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- DOCINHOS PARA FESTA -->
+        <article class="product-card" data-categoria="doces-tradicionais">
+
+          <div class="product-image product-image-sweets">
+
+            <div class="sweet-balls">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="image-caption">
+              imagem ilustrativa
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>DOCES TRADICIONAIS</span>
+              <span>♡</span>
+            </div>
+
+            <h3>
+              Docinhos para sua festa
+            </h3>
+
+            <p data-sabores="doces-tradicionais">
+              Brigadeiro, Branquinho, Beijinho e Casadinho.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="price">
+                100 unidades <strong data-preco="doces-tradicionais">R$ 120</strong>
+              </span>
+
+              <a
+                href="montar-pedido.html#doces-tradicionais"
+                aria-label="Personalizar pedido de docinhos tradicionais"
+              >
+                ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- DOCINHOS GOURMET -->
+        <article class="product-card" data-categoria="doces-gourmet">
+
+          <div class="product-image product-image-gourmet">
+
+            <div class="sweet-balls sweet-balls-gourmet">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="image-caption">
+              imagem ilustrativa
+            </span>
+
+          </div>
+
+          <div class="product-info">
+
+            <div class="product-meta">
+              <span>DOCES GOURMET</span>
+              <span>♡</span>
+            </div>
+
+            <h3>
+              Docinhos gourmet
+            </h3>
+
+            <p data-sabores="doces-gourmet">
+              Churros, Ferreirinho, Ninho com Nutella, Oreo e mais 2 sabores.
+            </p>
+
+            <div class="product-bottom">
+
+              <span class="price">
+                100 unidades <strong data-preco="doces-gourmet">R$ 175</strong>
+              </span>
+
+              <a
+                href="montar-pedido.html#doces-gourmet"
+                aria-label="Personalizar pedido de docinhos gourmet"
+              >
+                ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <div class="catalog-footer">
+
+        <span>
+          Mais sabores e combinações esperam por você.
+        </span>
+
+        <a class="text-link" href="#encomendas">
+          Ver como encomendar
+          <span>→</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- DESTAQUE DA MARCA -->
+    <section class="signature-section">
+
+      <div class="signature-art">
+
+        <div class="signature-circle">
+          feito<br>
+          <em>com afeto</em><br>
+          ✳
+        </div>
+
+        <span class="signature-small">
+          BEM PRENDA · DESDE O PRIMEIRO BOLO
+        </span>
+
+      </div>
+
+      <div class="signature-copy">
+
+        <span class="eyebrow">UM TOQUE ESPECIAL</span>
+
+        <h2>
+          Tem sabor que<br>
+          vira <em>memória.</em>
+        </h2>
+
+        <p>
+          Da escolha dos sabores aos detalhes da decoração, cada encomenda
+          é preparada para fazer parte de um momento importante.
+        </p>
+
+        <a class="button button-outline" href="#catalogo">
+          Encontre seu próximo favorito
+          <span>↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- NOSSA HISTÓRIA -->
+    <section class="about-section section" id="sobre">
+
+      <div class="about-copy">
+
+        <span class="eyebrow">NOSSA HISTÓRIA</span>
+
+        <h2>
+          Tudo começou<br>
+          com um <em>bolo.</em>
+        </h2>
+
+        <p>
+          O primeiro bolo nasceu de uma ocasião muito especial: o próprio
+          casamento. Sem poder comprar um, a Vic decidiu colocar a mão na
+          massa — e foi assim que começou essa história.
+        </p>
+
+        <p>
+          Hoje, cada encomenda carrega um pouco daquela mesma vontade de
+          criar algo gostoso e especial para alguém.
+        </p>
+
+        <a class="text-link" href="#encomendas">
+          Vamos preparar sua comemoração?
+          <span>→</span>
+        </a>
+
+      </div>
+
+      <div class="about-visual">
+
+        <!-- Para usar uma foto de vocês, substitua o arquivo img/nossa-historia.png -->
+        <img
+          class="about-photo"
+          src="img/nossa-historia.png"
+          alt="Confeiteira ao lado de bolos decorados"
+          width="1200"
+          height="800"
+          loading="lazy"
+        >
+
+        <span class="about-stamp">
+          feito com<br>
+          <em>carinho</em> ♡
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- ENCOMENDAS -->
+    <section class="order-section" id="encomendas">
+
+      <div class="order-inner">
+
+        <span class="eyebrow light">
+          SUA COMEMORAÇÃO COMEÇA AQUI
+        </span>
+
+        <h2>
+          Vamos adoçar<br>
+          esse <em>momento?</em>
+        </h2>
+
+        <p>
+          Escolha seus produtos no cardápio e monte seu pedido. Depois,
+          é só enviar os detalhes pelo WhatsApp para confirmar disponibilidade
+          e orçamento.
+        </p>
+
+        <a class="button button-light" href="montar-pedido.html">
+          Montar meu pedido
+          <span>↗</span>
+        </a>
+
+        <small>
+          Encomendas com pelo menos <b data-prazo>3 dias</b> de antecedência · Atendimento até 21h
+        </small>
+
+      </div>
+
+      <div class="order-decoration">
+        ♡<br>
+        ✳<br>
+        ♡
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+
+    <a class="brand footer-brand" href="#inicio">
+
+      <span class="brand-mark">bp</span>
+
+      <span class="brand-copy">
+        <strong>Bem Prenda</strong>
+        <small>CONFEITARIA ARTESANAL</small>
+      </span>
+
+    </a>
+
+    <p>
+      Bolos e doces feitos para celebrar.
+    </p>
+
+    <div class="footer-links">
+      <a href="#catalogo">Cardápio</a>
+      <a href="#sobre">Nossa história</a>
+      <a href="#encomendas">Encomendas</a>
+    </div>
+
+    <small>
+      © <span id="year">2026</span> Bem Prenda. Feito com carinho.
+    </small>
+
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE PARA MONTAR PEDIDO -->
+  <a
+    href="montar-pedido.html"
+    class="floating-order-button"
+    aria-label="Monte seu bolo"
+  >
+    <span>Monte seu bolo</span>
+    <span class="floating-order-arrow">→</span>
+  </a>
+
+</body>
+</html>
